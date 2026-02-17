@@ -1,0 +1,46 @@
+:root {
+  /* Colors - Aliases simplificados de tokens */
+  --color-primary: var(--color-primary-500);
+  --color-primary-dark: var(--color-primary-700);
+  --color-secondary: var(--color-secondary-400);
+  --color-accent: var(--color-accent-500);
+
+  --color-text: var(--color-text-primary);
+  --color-text-muted: var(--color-text-secondary);
+
+  --color-white: #ffffff;
+  --color-dark: var(--color-primary-900);
+
+  --color-bg: var(--color-background-primary);
+  --color-bg-alt: var(--color-background-secondary);
+  --color-border: var(--color-border-light);
+
+  /* Typography - Aliases simplificados */
+  --font-family: var(--font-family-primary);
+
+  /* Spacing - Aliases simplificados */
+  --spacing-xs: var(--spacing-1);
+  --spacing-sm: var(--spacing-2);
+  --spacing-md: var(--spacing-4);
+  --spacing-lg: var(--spacing-6);
+  --spacing-xl: var(--spacing-8);
+  --spacing-2xl: var(--spacing-12);
+  --spacing-3xl: var(--spacing-16);
+
+  /* Border Radius - Aliases simplificados */
+  --radius-sm: var(--radius-base);
+  --radius-md: var(--radius-lg);
+  --radius-lg: var(--radius-xl);
+  --radius-xl: var(--radius-2xl);
+
+  /* Shadows - Aliases simplificados */
+  --shadow-sm: var(--shadow-xs);
+  --shadow-md: var(--shadow-base);
+  --shadow-lg: var(--shadow-md);
+  --shadow-xl: var(--shadow-lg);
+
+  /* Transitions - Aliases simplificados */
+  --transition-fast: var(--duration-fast) var(--ease-in-out);
+  --transition-base: var(--duration-base) var(--ease-in-out);
+  --transition-slow: var(--duration-slow) var(--ease-in-out);
+}

@@ -1,0 +1,214 @@
+/* ============================================
+   BUTTON COMPONENT STYLES
+   ============================================ */
+
+.button {
+  /* Display & positioning */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-2);
+
+  /* Box model */
+  padding: var(--spacing-3) var(--spacing-6);
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+
+  /* Typography */
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-normal);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+
+  /* Interactividad */
+  cursor: pointer;
+  user-select: none;
+  transition: var(--transition-all);
+}
+
+/* Focus state - Accesibilidad */
+.button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--color-accent-300);
+}
+
+/* Hover general */
+.button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+/* Active state */
+.button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Disabled state */
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ============================================
+   VARIANTS - Diferentes estilos de botón
+   ============================================ */
+
+/* Primary - Verde principal */
+.primary {
+  background-color: var(--color-primary-500);
+  color: var(--color-neutral-100);
+  border-color: var(--color-primary-500);
+}
+
+.primary:hover:not(:disabled) {
+  background-color: var(--color-primary-600);
+  border-color: var(--color-primary-600);
+  box-shadow: var(--shadow-md);
+}
+
+.primary:active:not(:disabled) {
+  background-color: var(--color-primary-700);
+}
+
+/* Secondary - Beige claro */
+.secondary {
+  background-color: var(--color-neutral-100);
+  color: var(--color-primary-500);
+  border-color: var(--color-neutral-100);
+  font-weight: var(--font-weight-semibold);
+}
+
+.secondary:hover:not(:disabled) {
+  background-color: var(--color-neutral-200);
+  border-color: var(--color-neutral-200);
+  box-shadow: var(--shadow-md);
+}
+
+.secondary:active:not(:disabled) {
+  background-color: var(--color-neutral-300);
+}
+
+/* Outline - Con borde */
+.outline {
+  background-color: transparent;
+  color: var(--color-accent-500);
+  border-color: var(--color-accent-500);
+}
+
+.outline:hover:not(:disabled) {
+  background-color: var(--color-accent-500);
+  color: var(--color-neutral-100);
+  box-shadow: var(--shadow-sm);
+}
+
+.outline:active:not(:disabled) {
+  background-color: var(--color-accent-600);
+  border-color: var(--color-accent-600);
+}
+
+/* Accent - Verde amarillento vibrante para CTAs */
+.accent {
+  background-color: var(--color-accent-500);
+  color: var(--color-neutral-100);
+  border-color: var(--color-accent-500);
+}
+
+.accent:hover:not(:disabled) {
+  background-color: var(--color-accent-600);
+  border-color: var(--color-accent-600);
+  box-shadow: var(--shadow-lg);
+}
+
+.accent:active:not(:disabled) {
+  background-color: var(--color-accent-700);
+}
+
+/* Ghost - Mínimo */
+.ghost {
+  background-color: transparent;
+  color: var(--color-text-primary);
+  border-color: transparent;
+}
+
+.ghost:hover:not(:disabled) {
+  background-color: var(--color-neutral-100);
+}
+
+.ghost:active:not(:disabled) {
+  background-color: var(--color-neutral-200);
+}
+
+/* ============================================
+   SIZES
+   ============================================ */
+
+.small {
+  padding: var(--spacing-2) var(--spacing-4);
+  font-size: var(--font-size-sm);
+  gap: var(--spacing-1);
+}
+
+.medium {
+  padding: var(--spacing-3) var(--spacing-6);
+  font-size: var(--font-size-base);
+  gap: var(--spacing-2);
+}
+
+.large {
+  padding: var(--spacing-4) var(--spacing-8);
+  font-size: var(--font-size-lg);
+  gap: var(--spacing-2);
+}
+
+/* ============================================
+   MODIFIERS
+   ============================================ */
+
+.fullWidth {
+  width: 100%;
+}
+
+.iconOnly {
+  padding: var(--spacing-3);
+  aspect-ratio: 1;
+}
+
+.iconOnly.small {
+  padding: var(--spacing-2);
+}
+
+.iconOnly.large {
+  padding: var(--spacing-4);
+}
+
+.loading {
+  position: relative;
+  color: transparent;
+  pointer-events: none;
+}
+
+.loading::after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}

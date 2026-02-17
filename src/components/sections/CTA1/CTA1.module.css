@@ -1,0 +1,216 @@
+.cta {
+  height: 100vh;
+  padding: 0;
+  background: var(--color-neutral-100);
+  position: relative;
+  overflow: hidden;
+  min-height: 500px;
+  display: flex;
+  align-items: stretch;
+}
+
+/* ───── Contenedor principal: 2 columnas ───── */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+/* ───── Columna izquierda: círculo verde con texto ───── */
+.content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 60px 40px;
+  z-index: 2;
+}
+
+.textContent {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 420px;
+  padding-left: 40px;
+}
+
+.title {
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--color-primary-700);
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--color-primary-600);
+  margin: 0;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.ctaButton {
+  align-self: flex-start;
+  margin-top: 8px;
+  gap: 8px;
+  background: var(--color-accent-500);
+  color: var(--color-neutral-100);
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 12px 24px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ctaButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(162, 173, 61, 0.4);
+  background: var(--color-accent-600);
+}
+
+.imageContent {
+  position: relative;
+  background: linear-gradient(
+    135deg,
+    var(--color-accent-400) 0%,
+    var(--color-secondary-500) 100%
+  );
+  z-index: 1;
+}
+
+/* ===== CAPAS DE CÍRCULOS PARALLAX ===== */
+
+/* Capa de fondo - círculos semi-transparentes más grandes */
+.textCircleBackground {
+  position: absolute;
+  top: 5%;
+  left: 5%;
+  background: rgba(162, 173, 61, 0.15);
+  clip-path: circle(45% at 50% 50%);
+  width: 600px;
+  height: 600px;
+  z-index: 0;
+  will-change: transform;
+}
+
+.imageCircleBackground {
+  position: absolute;
+  top: 5%;
+  right: 5%;
+  background: rgba(212, 221, 127, 0.12);
+  clip-path: circle(40% at 50% 50%);
+  width: 550px;
+  height: 550px;
+  z-index: 0;
+  will-change: transform;
+}
+
+/* Capa principal - círculos grandes con mayor opacidad */
+.textCircle {
+  position: absolute;
+  top: 8%;
+  left: 8%;
+  background: rgba(162, 173, 61, 0.25);
+  clip-path: circle(42% at 50% 50%);
+  width: 500px;
+  height: 500px;
+  z-index: 1;
+  will-change: transform;
+}
+
+.imageCircle {
+  position: absolute;
+  bottom: 8%;
+  right: 8%;
+  background: rgba(212, 221, 127, 0.2);
+  clip-path: circle(38% at 50% 50%);
+  width: 480px;
+  height: 480px;
+  z-index: 1;
+  will-change: transform;
+}
+
+/* Capa frontal - círculos pequeños decorativos */
+.textCircleForeground {
+  position: absolute;
+  top: 20%;
+  left: 15%;
+  background: rgba(162, 173, 61, 0.35);
+  clip-path: circle(50% at 50% 50%);
+  width: 280px;
+  height: 280px;
+  z-index: 1;
+  will-change: transform;
+}
+
+.imageCircleForeground {
+  position: absolute;
+  bottom: 15%;
+  right: 15%;
+  background: rgba(212, 221, 127, 0.3);
+  clip-path: circle(50% at 50% 50%);
+  width: 240px;
+  height: 240px;
+  z-index: 1;
+  will-change: transform;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .cta {
+    height: auto;
+    min-height: auto;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    min-height: 600px;
+  }
+
+  .content {
+    padding: 60px 24px;
+    justify-content: center;
+  }
+
+  .textContent {
+    padding-left: 0;
+    max-width: 100%;
+  }
+
+  .imageContent {
+    display: none;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+  }
+
+  /* Ajustar círculos para mobile */
+  .textCircleBackground,
+  .imageCircleBackground,
+  .textCircle,
+  .imageCircle {
+    width: 300px;
+    height: 300px;
+  }
+
+  .textCircleForeground,
+  .imageCircleForeground {
+    width: 180px;
+    height: 180px;
+  }
+}

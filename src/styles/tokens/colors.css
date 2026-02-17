@@ -1,0 +1,88 @@
+/* ============================================
+   COLOR TOKENS - NUEVO DÍA
+   ============================================ */
+
+:root {
+  /* Primary Colors - Verde oscuro como color principal */
+  --color-primary-50: #f5f6f3;
+  --color-primary-100: #e8eae1;
+  --color-primary-200: #d1d5c3;
+  --color-primary-300: #b0b89f;
+  --color-primary-400: #888f75;
+  --color-primary-500: #5a5f3a; /* Base - Verde oliva oscuro */
+  --color-primary-600: #4a4f2f;
+  --color-primary-700: #3a3f25;
+  --color-primary-800: #2a2f1a;
+  --color-primary-900: #1a1f10;
+
+  /* Accent Colors - Verde amarillento vibrante */
+  --color-accent-50: #fefef5;
+  --color-accent-100: #fcfce8;
+  --color-accent-200: #f9f9d1;
+  --color-accent-300: #e8ed9f;
+  --color-accent-400: #c5d266;
+  --color-accent-500: #a2ad3d; /* Verde amarillento principal */
+  --color-accent-600: #8a9333;
+  --color-accent-700: #6f7829;
+  --color-accent-800: #545d1f;
+  --color-accent-900: #3a4215;
+
+  /* Secondary Colors - Verde claro */
+  --color-secondary-50: #fafbf5;
+  --color-secondary-100: #f5f7e8;
+  --color-secondary-200: #eaeed1;
+  --color-secondary-300: #dfe5b3;
+  --color-secondary-400: #d4dd7f; /* Verde claro */
+  --color-secondary-500: #c5ce65;
+  --color-secondary-600: #a8b14d;
+  --color-secondary-700: #868c3d;
+  --color-secondary-800: #64682d;
+  --color-secondary-900: #42441d;
+
+  /* Neutral Colors - Beige a tonos tierra */
+  --color-neutral-50: #f8f8f3;
+  --color-neutral-100: #f0efd8; /* Beige muy claro */
+  --color-neutral-200: #e5e4c8;
+  --color-neutral-300: #d4d3b3;
+  --color-neutral-400: #b8b79a;
+  --color-neutral-500: #9c9b82;
+  --color-neutral-600: #7d7c68;
+  --color-neutral-700: #5e5d4e;
+  --color-neutral-800: #3f3e34;
+  --color-neutral-900: #20201a;
+
+  /* Semantic Colors - Estados y feedback */
+  --color-success-light: #d1fae5;
+  --color-success: #10b981;
+  --color-success-dark: #059669;
+
+  --color-error-light: #fee2e2;
+  --color-error: #ef4444;
+  --color-error-dark: #dc2626;
+
+  --color-warning-light: #fef3c7;
+  --color-warning: #f59e0b;
+  --color-warning-dark: #d97706;
+
+  --color-info-light: #dbeafe;
+  --color-info: #3b82f6;
+  --color-info-dark: #2563eb;
+
+  /* Aplicación de colores - Semantic aliases */
+  --color-text-primary: var(--color-primary-900);
+  --color-text-secondary: var(--color-primary-600);
+  --color-text-tertiary: var(--color-neutral-500);
+  --color-text-inverse: var(--color-neutral-50);
+
+  --color-background-primary: #ffffff;
+  --color-background-secondary: var(--color-neutral-50);
+  --color-background-tertiary: var(--color-neutral-100);
+  --color-background-inverse: var(--color-primary-500);
+
+  --color-border-light: var(--color-neutral-200);
+  --color-border-medium: var(--color-neutral-300);
+  --color-border-dark: var(--color-neutral-400);
+
+  --color-overlay: rgba(90, 95, 58, 0.5);
+  --color-overlay-light: rgba(90, 95, 58, 0.25);
+}
